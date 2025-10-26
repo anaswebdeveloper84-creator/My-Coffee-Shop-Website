@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sun Rise — Coffee Shop</title>
+  <meta name="description" content="Roast & Rise — specialty coffee, pastries, and cozy atmosphere."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Roast & Rise</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="mobile-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Fresh roasted coffee — crafted for your morning.</h1>
+          <p class="lead">Single-origin beans, house-roasted blends, and locally made pastries. Sit back, relax, and enjoy a perfect cup.</p>
+          <a class="btn" href="#menu">View Menu</a>
+        </div>
+        <figure class="hero-image" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=80&auto=format&fit=crop" alt="">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="container section">
+      <header class="section-header">
+        <h2>Our Menu</h2>
+        <div class="filters">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="coffee">Coffee</button>
+          <button data-filter="tea">Tea</button>
+          <button data-filter="pastry">Pastries</button>
+        </div>
+      </header>
+
+      <div class="menu-grid" id="menuGrid">
+ <div class="menu-grid" id="menuGrid">
+  <!-- Menu cards -->
+  <article class="menu-card" data-category="coffee">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&q=60&auto=format&fit=crop" alt="Espresso">
+    <div class="card-body">
+      <div>
+        <h3>Espresso</h3>
+        <p>Rich, concentrated shot — intense and aromatic.</p>
+        <div class="price">PKR 300</div>
+      </div>
+      <button class="buy-btn" data-item="Espresso" data-price="300">Buy Now</button>
+    </div>
+  </article>
+
+  <article class="menu-card" data-category="coffee">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&q=60&auto=format&fit=crop&sat=-20" alt="Latte">
+    <div class="card-body">
+      <div>
+        <h3>Latte</h3>
+        <p>Silky steamed milk with a double shot of espresso.</p>
+        <div class="price">PKR 450</div>
+      </div>
+      <button class="buy-btn" data-item="Latte" data-price="450">Buy Now</button>
+    </div>
+  </article>
+
+  <article class="menu-card" data-category="coffee">
+    <img src="https://images.unsplash.com/photo-1445077111831-4f2b1a2b8b7e?w=800&q=60&auto=format&fit=crop" alt="Cold Brew">
+    <div class="card-body">
+      <div>
+        <h3>Cold Brew</h3>
+        <p>Slow-steeped, smooth, and low-acid.</p>
+        <div class="price">PKR 380</div>
+      </div>
+      <button class="buy-btn" data-item="Cold Brew" data-price="380">Buy Now</button>
+    </div>
+  </article>
+</div>
+
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="container section gallery-section">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <div class="main-photo">
+          <img id="mainPhoto" src="https://images.unsplash.com/photo-1521305916504-4a1121188589?w=1200&q=80&auto=format&fit=crop" alt="Coffee cup">
+        </div>
+        <div class="thumbs" role="list">
+          <button class="thumb active" data-src="https://images.unsplash.com/photo-1521305916504-4a1121188589?w=1200&q=80&auto=format&fit=crop" aria-label="Coffee cup thumbnail">
+            <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?w=400&q=60&auto=format&fit=crop" alt="">
+          </button>
+          <button class="thumb" data-src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=80&auto=format&fit=crop" aria-label="Latte thumbnail">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=60&auto=format&fit=crop" alt="">
+          </button>
+          <button class="thumb" data-src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1200&q=80&auto=format&fit=crop" aria-label="Espresso thumbnail">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400&q=60&auto=format&fit=crop" alt="">
+          </button>
+          <button class="thumb" data-src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&q=80&auto=format&fit=crop" aria-label="Pastry thumbnail">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=60&auto=format&fit=crop" alt="">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container section about-section">
+      <h2>About Roast & Rise</h2>
+      <p>We are a local coffee shop roasting our beans weekly. We source responsibly and work with small farms to bring you unique flavors in every cup.</p>
+      <ul class="plain-list">
+        <li>Locally roasted beans</li>
+        <li>Fresh pastries daily</li>
+        <li>Comfortable seating & free Wi-Fi</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container section contact-section">
+      <h2>Contact / Order</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name <span class="muted">(optional)</span></label>
+          <input id="name" name="name" type="text" placeholder="Your name">
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email <span class="required">*</span></label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <small class="error" id="emailError" aria-live="polite"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message / Order <span class="required">*</span></label>
+          <textarea id="message" name="message" rows="4" placeholder="What would you like to order or ask?" required></textarea>
+          <small class="error" id="messageError" aria-live="polite"></small>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Send</button>
+        </div>
+
+        <div id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Sun Rise</strong>
+        <p>123 Bean St, Nawabshah { S.B.A } • Mon–Sun 7am–8pm</p>
+      </div>
+      <p class="copyright">© <span id="year"></span> Roast & Rise</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
